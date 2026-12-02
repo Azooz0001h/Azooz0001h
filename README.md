@@ -1,5 +1,5 @@
 # 💫 About Me:
-Skilled Electronics and Embedded Systems Engineer with a strong foundation in advanced calculus, C programming, and AVR microcontrollers. Proficient in designing and implementing embedded systems for various applications. I am currently working as a data annotator on various AI platforms for nearly ~2 years
+Skilled Electronics and Embedded Systems Engineer with a strong foundation in advanced calculus, C programming, and AVR microcontrollers. Proficient in designing and implementing embedded systems for various applications. I have been working as a data annotator on various AI platforms for nearly ~2 years
 
 
 ## 🌐 Socials:
