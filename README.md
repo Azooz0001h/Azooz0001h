@@ -19,7 +19,7 @@ Skilled Electronics and Embedded Systems Engineer with a strong foundation in ad
 [![](https://komarev.com/ghpvc/?username=Azooz0001h&icon=0&color=0)](https://visitcount.itsvg.in)
 
   ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/https://buymeacoffee.com/abdelrhmanx) 
+  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](buymeacoffee.com/abdelrhmanx) 
 
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
